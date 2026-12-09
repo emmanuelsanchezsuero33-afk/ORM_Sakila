@@ -1,0 +1,16 @@
+# Archivos compilados
+target/
+*.class
+
+# Archivos de configuracion local
+.env
+.env.*
+*.local
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuracion personal de VS Code
+.vscode/
