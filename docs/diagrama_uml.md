@@ -1,10 +1,7 @@
 # Diagrama UML - Proyecto ORM Sakila
 
 ```mermaid
-
 classDiagram
-
-
 
     class Entity {
         <<abstract>>
@@ -40,7 +37,11 @@ classDiagram
 
     %% MODELOS
 
-    class Actor
+    class Actor {
+        -String firstName
+        -String lastName
+        -LocalDateTime lastUpdate
+    }
 
     class Film {
         -String title
@@ -49,11 +50,12 @@ classDiagram
         -Language language
         -Language originalLanguage
         -Integer rentalDuration
-        -Double rentalRate
+        -BigDecimal rentalRate
         -Integer length
-        -Double replacementCost
+        -BigDecimal replacementCost
         -String rating
         -String specialFeatures
+        -LocalDateTime lastUpdate
     }
 
     class Customer
@@ -323,3 +325,4 @@ classDiagram
     Main --> FilmTextView
     Main --> ExportView
     Main --> StatisticsView
+```
